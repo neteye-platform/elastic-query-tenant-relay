@@ -18,7 +18,7 @@ dependencies = [
     "uvicorn==0.54.0",
 ]
 [dependency-groups]
-dev = ["prek==0.5.11", "pytest==9.2.0", "ruff==0.17.5", "ty==0.0.105"]
+dev = ["prek==0.5.11", "pytest==9.2.0", "ruff==0.17.5", "ty==1.4.0"]
 
 [build-system]
 requires = ["hatchling", "hatch-vcs"]
