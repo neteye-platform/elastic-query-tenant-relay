@@ -14,7 +14,7 @@ jobs:
     permissions:
       contents: read
       packages: write
-    uses: neteye-platform/repo-commons/.github/workflows/build-docker-image.yaml@d082f67f4dbafda0db74b64c63fc7bfb34af6cd7 # main
+    uses: neteye-platform/repo-commons/.github/workflows/build-docker-image.yaml@1de0740745498f496ccd6f49518d70b27681b29a # main
     secrets: inherit
     with:
       working-directory: .
