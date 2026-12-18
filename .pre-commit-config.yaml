@@ -52,7 +52,7 @@ repos:
       - id: shellcheck
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: ef6cf06c079dd6b299dfc720b0f14400c9d168e1 # frozen: v0.17.5
+    rev: 580f4ecf88124e8226fb96231fe92f115d14b339 # frozen: v0.17.8
     hooks:
       - id: ruff-check
         args:
@@ -60,33 +60,33 @@ repos:
       - id: ruff-format
 
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 00eaed0068329eb6ca6bcb8de7b46c372d8d1c19 # frozen: 0.13.9
+    rev: 9c045ec19dc98040ec6b39dc18b1939e9640187a # frozen: 0.14.0
     hooks:
       - id: uv-lock
 
   - repo: https://github.com/astral-sh/ty-pre-commit
-    rev: f0887e3a83e09f2f0b6704f87eb871aef8ed11a5 # frozen: v0.0.105
+    rev: f9a43c7988c5e69c3889462b567eafc3524a8f23 # frozen: v1.5.0
     hooks:
       - id: ty
         args: [--isolated, --no-python-downloads, --no-cache]
 
   - repo: https://github.com/ansible/ansible-lint
-    rev: b74fb6f73d234bf92672372cb1c10768e4018d16 # frozen: v26.11.0
+    rev: b5609548ec49df35aabb89b6cb71de8f398cd195 # frozen: v26.11.1
     hooks:
       - id: ansible-lint
 
   - repo: https://github.com/hadolint/hadolint
-    rev: 2eece55955ced00200be9729e9728cb7dacca505 # frozen: v2.15.1
+    rev: 362774a60f0f9bec4aabb7c6c367a7c40630ee00 # frozen: v2.16.1
     hooks:
       - id: hadolint-docker
 
   - repo: https://github.com/DavidAnson/markdownlint-cli2
-    rev: c01a1853c19b175aee6a09f24e2ad9b748c485ad # frozen: v0.24.1
+    rev: f9ea9a3fc0aa417e7aa0eef0d2477acbc75278c3 # frozen: v0.25.0
     hooks:
       - id: markdownlint-cli2
 
   - repo: https://github.com/renovatebot/pre-commit-hooks
-    rev: 07f0d02ea1d32edfbe4cbde9de9e9aa0a90ca711 # frozen: 44.251.0
+    rev: 1b87d39eec8be152c968f28684ba9e4e905bca24 # frozen: 45.41.3
     hooks:
       - id: renovate-config-validator
         args: [--strict]
