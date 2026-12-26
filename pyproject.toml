@@ -10,15 +10,15 @@ authors = [
 ]
 requires-python = ">=3.14"
 dependencies = [
-    "apscheduler==3.11.3",
+    "apscheduler==3.11.4",
     "elastic-apm==6.26.3",
-    "elasticsearch==9.5.1",
-    "fastapi==0.163.2",
-    "pydantic-settings==2.16.3",
-    "uvicorn==0.54.0",
+    "elasticsearch==9.6.2",
+    "fastapi==0.168.5",
+    "pydantic-settings==2.16.4",
+    "uvicorn==0.58.0",
 ]
 [dependency-groups]
-dev = ["prek==0.5.11", "pytest==9.2.0", "ruff==0.17.5", "ty==0.0.105"]
+dev = ["prek==0.6.2", "pytest==9.2.0", "ruff==0.17.8", "ty==0.0.115"]
 
 [build-system]
 requires = ["hatchling", "hatch-vcs"]
